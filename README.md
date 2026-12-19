@@ -1,10 +1,14 @@
-# smegasberla
+<div align="center">
 
-```
-> Self-taught, low-level, and allergic to abstractions I don't understand.
-```
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1a1a2e&height=200&section=header&text=smegasberla&fontSize=48&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=Low-level%20C%20%7C%20Self-taught%20%7C%20Systems%20Programming&descAlignY=58&descSize=18)
 
-Solo developer working through systems programming from the ground up — C, manual memory management, and the kind of bugs that only `gdb` and AddressSanitizer can find.
+</div>
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Self-taught+systems+programmer;Building+everything+from+scratch+in+C;Manual+memory%2C+no+shortcuts;Currently+debugging+something...)](https://git.io/typing-svg)
+
+</div>
 
 ---
 
@@ -33,5 +37,11 @@ Solo developer working through systems programming from the ground up — C, man
 Building toward **Prism** — more on that soon.
 
 ---
+
+<div align="center">
+
+![snake](https://raw.githubusercontent.com/smegasberla/smegasberla/output/github-contribution-grid-snake.svg)
+
+</div>
 
 <p align="center"><i>Understanding the machine, one segfault at a time.</i></p>
