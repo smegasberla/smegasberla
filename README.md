@@ -22,6 +22,23 @@
 
 ---
 
+### Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=smegasberla&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smegasberla&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="38%" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=smegasberla&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="55%" />
+
+</div>
+
+---
+
 ### Shipped
 
 | Project | Description |
@@ -40,7 +57,11 @@ Building toward **Prism** — more on that soon.
 
 <div align="center">
 
-![snake](https://raw.githubusercontent.com/smegasberla/smegasberla/output/github-contribution-grid-snake-dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smegasberla/smegasberla/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smegasberla/smegasberla/output/github-contribution-grid-snake.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/smegasberla/smegasberla/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 
