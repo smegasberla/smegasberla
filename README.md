@@ -40,7 +40,7 @@ Building toward **Prism** — more on that soon.
 
 <div align="center">
 
-![snake](https://raw.githubusercontent.com/smegasberla/smegasberla/output/github-contribution-grid-snake.svg)
+![snake](https://raw.githubusercontent.com/smegasberla/smegasberla/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
