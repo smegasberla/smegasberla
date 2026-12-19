@@ -1,32 +1,37 @@
-# Hi there, I'm smegasberla! 
+# smegasberla
 
-Self-taught developer passionate about low-level programming, C++, and systems development.
+```
+> Self-taught, low-level, and allergic to abstractions I don't understand.
+```
+
+Solo developer working through systems programming from the ground up — C, manual memory management, and the kind of bugs that only `gdb` and AddressSanitizer can find.
 
 ---
 
-### 🛠️ Tech & Skills
+### Stack
 
-![C](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-- **Languages & Frameworks:** C++
-- **Specializations:** Systems Programming (Learning), Dev Tools
-- **Computer Science:** Attended Harvard's **CS50x** 🎓
+**Foundations:** Harvard CS50x
+**Current focus:** systems programming, developer tooling, memory-safe-by-hand C
 
 ---
 
-### 🚀 What I'm Working On
+### Shipped
 
-- 🔨 Developing system tools and utilities in C
-- 🌌 Upcoming project: **Prism** *(Stay tuned!)*
-
-### 💼 What i shipped
-
-- fsync. A small but functional file syncing tool: https://github.com/smegasberla/sync
-- hashamp. A simple, built by hand, hashmap implementation in C: https://github.com/smegasberla/hashmap
-- dynarray. A simple, built by hand, dynamic array implementation in C: https://github.com/smegasberla/dynarray
+| Project | Description |
+|---|---|
+| [**sync**](https://github.com/smegasberla/sync) | A small but functional file-syncing tool, written in C++ without AI assistance |
+| [**hashmap**](https://github.com/smegasberla/hashmap) | A hashmap built by hand in C — separate chaining, generic values, verified with AddressSanitizer |
+| [**dynarray**](https://github.com/smegasberla/dynarray) | A generic dynamic array in C — type-agnostic via `element_size`, amortized O(1) growth |
 
 ---
-<p align="center">
-  <i>"Always learning, always building."</i>
-</p>
+
+### In progress
+
+Building toward **Prism** — more on that soon.
+
+---
+
+<p align="center"><i>Understanding the machine, one segfault at a time.</i></p>
