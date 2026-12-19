@@ -17,12 +17,14 @@ Self-taught developer passionate about low-level programming, C++, and systems d
 
 ### 🚀 What I'm Working On
 
-- 🔨 Developing system tools and utilities in C++
+- 🔨 Developing system tools and utilities in C
 - 🌌 Upcoming project: **Prism** *(Stay tuned!)*
 
 ### 💼 What i shipped
 
 - fsync. A small but functional file syncing tool: https://github.com/smegasberla/sync
+- hashamp. A simple, built by hand, hashmap implementation in C
+- dynarray. A simple, built by hand, dynamic array implementation in C
 
 ---
 <p align="center">
