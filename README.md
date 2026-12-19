@@ -23,8 +23,8 @@ Self-taught developer passionate about low-level programming, C++, and systems d
 ### 💼 What i shipped
 
 - fsync. A small but functional file syncing tool: https://github.com/smegasberla/sync
-- hashamp. A simple, built by hand, hashmap implementation in C
-- dynarray. A simple, built by hand, dynamic array implementation in C
+- hashamp. A simple, built by hand, hashmap implementation in C: https://github.com/smegasberla/hashmap
+- dynarray. A simple, built by hand, dynamic array implementation in C: https://github.com/smegasberla/dynarray
 
 ---
 <p align="center">
