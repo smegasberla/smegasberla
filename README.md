@@ -26,8 +26,8 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/smegasberla/smegasberla/main/profile-summary-card-output/3-stats.svg" width="48%" />
-<img src="https://raw.githubusercontent.com/smegasberla/smegasberla/main/profile-summary-card-output/2-most-commit-language.svg" width="38%" />
+<img src="https://raw.githubusercontent.com/smegasberla/smegasberla/main/profile-summary-card-output/default/3-stats.svg" width="48%" />
+<img src="https://raw.githubusercontent.com/smegasberla/smegasberla/main/profile-summary-card-output/default/2-most-commit-language.svg" width="38%" />
 
 </div>
 
