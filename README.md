@@ -45,9 +45,7 @@
 
 | Project | Description |
 |---|---|
-| [**sync**](https://github.com/smegasberla/sync) | A small but functional file-syncing tool, written in C++ without AI assistance |
-| [**hashmap**](https://github.com/smegasberla/hashmap) | A hashmap built by hand in C — separate chaining, generic values, verified with AddressSanitizer |
-| [**dynarray**](https://github.com/smegasberla/dynarray) | A generic dynamic array in C — type-agnostic via `element_size`, amortized O(1) growth |
+| [**fs**](https://github.com/smegasberla/fs) | A small, complete, cross platform directory and file IO library in C |
 
 ---
 
