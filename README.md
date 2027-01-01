@@ -26,8 +26,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=smegasberla&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smegasberla&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&exclude_repo=crush-fixed,ggcode" width="38%" />
+<img src="https://raw.githubusercontent.com/smegasberla/smegasberla/main/profile-summary-card-output/3-stats.svg" width="48%" />
+<img src="https://raw.githubusercontent.com/smegasberla/smegasberla/main/profile-summary-card-output/2-most-commit-language.svg" width="38%" />
+
+</div>
 
 </div>
 
