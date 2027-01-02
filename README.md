@@ -47,6 +47,7 @@
 |---|---|
 | [**fs**](https://github.com/smegasberla/fs) | A small, complete, cross platform directory and file IO library in C |
 | [**vec**](https://github.com/smegasberla/vec) | A small, complete, dynamic array implementation in C using macros |
+| [**arena**](https://github.com/smegasberla/arena) | A single-header, cross-platform bump-pointer (arena) allocator for C. |
 
 ---
 
